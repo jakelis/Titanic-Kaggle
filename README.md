@@ -1,5 +1,7 @@
-This repository contains my attempt on the classic Kaggle competition - Titanic 
+This repository contains my attempt on the classic Kaggle competition - Titanic
+
 Click the link and see it on my Kaggle page ! 
+
 Link here :point_right: https://www.kaggle.com/code/l1sdev/titanic?scriptVersionId=285199612
 
 # My Workflow
